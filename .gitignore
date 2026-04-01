@@ -1,0 +1,9 @@
+.env
+__pycache__/
+credentials.json
+token.json
+.venv/
+*.pyc
+.DS_Store
+output/
+client_secret_*.json
